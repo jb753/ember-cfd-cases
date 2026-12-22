@@ -2,3 +2,5 @@ ls89.npy -text
 ls89_mach.txt -text
 lisa.p3d -text
 lisa.fvbnd -text
+sco2_cascade.p3d -text
+sco2_cascade.fvbnd -text
